@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Centro Velasteguí | Psicología y salud mental en Quito</title>
+  <meta name="description" content="Centro de psicopatología en Quito. Clínica psicoanalítica que trabaja en equipo: admisión, coadmisión, terapia individual y grupal, supervisión semanal y psiquiatría articulada.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Lora:wght@400;600&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <a class="salto" href="#contenido">Saltar al contenido</a>
+
+  <!-- ================================ CABECERA ================================ -->
+  <header class="cabecera">
+    <div class="contenedor cabecera__interior">
+      <a class="marca" href="index.html">
+        <svg class="marca__logo" viewBox="0 0 100 100" role="img" aria-label="Logotipo de Centro Velasteguí: la letra griega psi trazada dentro de un círculo" focusable="false">
+          <circle cx="50" cy="50" r="50" fill="var(--azul-profundo)"></circle>
+          <g transform="translate(50 50) scale(0.66) translate(-50 -50)">
+            <path d="M20 26 L20 52 A30 30 0 0 0 80 52 L80 26 M50 8 L50 94"
+                  fill="none" stroke="var(--hueso)" stroke-width="7" stroke-linecap="round"></path>
+          </g>
+        </svg>
+        <span>
+          <span class="marca__nombre">Centro Velasteguí</span>
+          <span class="marca__bajada">Psicología y salud mental</span>
+        </span>
+      </a>
+
+      <button class="hamburguesa" id="btn-menu" type="button" aria-expanded="false" aria-controls="nav-principal" aria-label="Abrir el menú de navegación">
+        <svg width="18" height="14" viewBox="0 0 18 14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true" focusable="false">
+          <path d="M1 1h16M1 7h16M1 13h16"></path>
+        </svg>
+        Menú
+      </button>
+
+      <nav class="nav" id="nav-principal" aria-label="Navegación principal" hidden>
+        <ul class="nav__lista">
+          <li><a href="index.html" aria-current="page">Inicio</a></li>
+          <li><a href="modelo.html">Cómo trabajamos</a></li>
+          <li><a href="areas.html">Áreas de atención</a></li>
+          <li><a href="empresas.html">Empresas y escuelas</a></li>
+          <li><a href="equipo.html">Equipo</a></li>
+          <li><a href="contacto.html">Contacto</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido">
+
+    <!-- ================================== HERO ================================== -->
+    <section class="hero">
+      <div class="contenedor hero__interior">
+        <div class="hero__texto">
+          <p class="kicker">Centro de psicopatología &middot; Quito</p>
+          <h1>Entrás a un equipo, no a un consultorio.</h1>
+          <p class="lead">Somos una clínica psicoanalítica que trabaja en equipo, en tiempos humanos y con la comunidad adentro. Cada consulta pasa por una admisión, una derivación acompañada y una supervisión semanal donde todo el equipo revisa el caso.</p>
+          <div class="hero__acciones">
+            <a class="btn btn--primario" href="contacto.html">Pedir una cita</a>
+            <a class="btn btn--secundario" href="modelo.html">Cómo trabajamos</a>
+          </div>
+        </div>
+
+        <svg class="hero__marca-agua" viewBox="0 0 100 100" role="img" aria-label="Ilustración de la letra griega psi, símbolo de la psicología" focusable="false">
+          <circle cx="50" cy="50" r="49" fill="none" stroke="currentColor" stroke-width="1"></circle>
+          <g transform="translate(50 50) scale(0.66) translate(-50 -50)">
+            <path d="M20 26 L20 52 A30 30 0 0 0 80 52 L80 26 M50 8 L50 94"
+                  fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"></path>
+          </g>
+        </svg>
+      </div>
+    </section>
+
+    <!-- ============================= MODELO EN 3 PASOS ========================== -->
+    <section class="seccion" aria-labelledby="t-modelo">
+      <div class="contenedor">
+        <div class="encabezado-seccion encabezado-seccion--ancho">
+          <p class="kicker">El modelo</p>
+          <h2 id="t-modelo">Nadie es derivado a ciegas</h2>
+          <p>Antes de que exista una terapia, existe una escucha. El recorrido de una consulta en el centro está ordenado: primero se escucha, después se decide con quién y cómo se trabaja, y en todo momento el equipo acompaña esa decisión.</p>
+        </div>
+
+        <ol class="pasos-resumen">
+          <li>
+            <span class="paso-etiqueta">Paso 01</span>
+            <h3>Admisión</h3>
+            <p>Una primera entrevista con una psicóloga especializada en psicodiagnóstico. No se asigna terapeuta antes de escuchar.</p>
+          </li>
+          <li>
+            <span class="paso-etiqueta">Paso 02</span>
+            <h3>Coadmisión</h3>
+            <p>Una segunda entrevista con la misma entrevistadora y el terapeuta al que se derivará. La derivación se hace acompañada.</p>
+          </li>
+          <li>
+            <span class="paso-etiqueta">Paso 03</span>
+            <h3>Terapia y supervisión</h3>
+            <p>Intervenciones psicoanalíticas acotadas —meses, no años— y una supervisión semanal donde el equipo completo revisa el caso.</p>
+          </li>
+        </ol>
+
+        <p style="margin-top:2rem"><a class="enlace-flecha" href="modelo.html">Ver el modelo completo, paso a paso <span aria-hidden="true">&rarr;</span></a></p>
+      </div>
+    </section>
+
+    <!-- ================================= ÁREAS ================================= -->
+    <section class="seccion seccion--alt" aria-labelledby="t-areas">
+      <div class="contenedor">
+        <div class="encabezado-seccion">
+          <p class="kicker">Áreas de atención</p>
+          <h2 id="t-areas">A quiénes atendemos</h2>
+          <p>Cada área tiene terapeutas formados en ella. La admisión define cuál corresponde; no lo define la persona que consulta ni el azar de una agenda.</p>
+        </div>
+
+        <div class="rejilla rejilla--3">
+          <article class="tarjeta">
+            <svg class="tarjeta__icono" width="28" height="28" viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+              <circle cx="14" cy="9" r="4.5"></circle>
+              <path d="M5.5 24c0-4.4 3.8-7 8.5-7s8.5 2.6 8.5 7"></path>
+            </svg>
+            <h3>Adultos</h3>
+            <p>Angustia, duelo, trabajo, vínculos, momentos de crisis. Un espacio para poner en palabras lo que insiste.</p>
+          </article>
+
+          <article class="tarjeta">
+            <svg class="tarjeta__icono" width="28" height="28" viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+              <circle cx="9" cy="10" r="3.5"></circle>
+              <circle cx="19.5" cy="12" r="2.8"></circle>
+              <path d="M3 23c0-3.6 2.7-5.8 6-5.8s6 2.2 6 5.8"></path>
+              <path d="M16.5 23c.3-2.6 1.8-4.2 4-4.2 2 0 3.4 1.3 4 3.4"></path>
+            </svg>
+            <h3>Niños y adolescentes</h3>
+            <p>Trabajo con el niño o el adolescente y con quienes lo sostienen. La escuela y la familia forman parte del tratamiento.</p>
+          </article>
+
+          <article class="tarjeta">
+            <svg class="tarjeta__icono" width="28" height="28" viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+              <path d="M3 13 14 4l11 9"></path>
+              <path d="M6 12v11h16V12"></path>
+              <path d="M11 23v-6h6v6"></path>
+            </svg>
+            <h3>Familia y pareja</h3>
+            <p>Cuando el malestar no es de uno solo sino de la trama que se comparte. Se trabaja el lazo, no la culpa.</p>
+          </article>
+
+          <article class="tarjeta">
+            <svg class="tarjeta__icono" width="28" height="28" viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+              <path d="M14 3v8"></path>
+              <circle cx="14" cy="17" r="7"></circle>
+              <path d="M9 12.5 19 21.5"></path>
+            </svg>
+            <h3>Adicciones</h3>
+            <p>El consumo se aborda como síntoma, no como defecto moral. Terapia individual, dispositivo grupal y articulación psiquiátrica cuando hace falta.</p>
+          </article>
+
+          <article class="tarjeta">
+            <p class="chip chip--pendiente">En desarrollo</p>
+            <h3>Psicosis y cuadros graves</h3>
+            <p>Requiere articulación psiquiátrica y asesoría legal permanente. Se abrirá cuando esté garantizada, no antes.</p>
+          </article>
+
+          <article class="tarjeta">
+            <svg class="tarjeta__icono" width="28" height="28" viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+              <circle cx="7" cy="8" r="3"></circle>
+              <circle cx="21" cy="8" r="3"></circle>
+              <circle cx="14" cy="20" r="3"></circle>
+              <path d="M9.5 9.8 12 17M18.5 9.8 16 17M10 8h8"></path>
+            </svg>
+            <h3>Terapia grupal</h3>
+            <p>En paralelo a la individual cuando el caso lo permite. Un dispositivo casi inexistente en la oferta local de Quito.</p>
+          </article>
+        </div>
+
+        <p style="margin-top:2rem"><a class="enlace-flecha" href="areas.html">Conocer cada área <span aria-hidden="true">&rarr;</span></a></p>
+      </div>
+    </section>
+
+    <!-- ============================ FRANJA DEL PROBLEMA ========================= -->
+    <section class="seccion seccion--oscura" aria-labelledby="t-cifras">
+      <div class="contenedor">
+        <div class="encabezado-seccion">
+          <p class="kicker">Por qué existimos</p>
+          <h2 id="t-cifras">La distancia entre el malestar y el tratamiento</h2>
+        </div>
+
+        <ul class="cifras">
+          <li>
+            <span class="cifra__dato">3 de cada 4</span>
+            <p class="cifra__texto">personas con un trastorno mental de moderado a grave en América Latina no reciben ningún tratamiento (74,7%).</p>
+          </li>
+          <li>
+            <span class="cifra__dato">1 de cada 4</span>
+            <p class="cifra__texto">habitantes de Quito se percibe con un problema de salud mental; de ellos, solo 1 de cada 4 tiene un diagnóstico dado por un profesional.</p>
+          </li>
+          <li>
+            <span class="cifra__dato">&lt; 1</span>
+            <p class="cifra__texto">psiquiatra por cada 100.000 habitantes en Ecuador (0,42).</p>
+          </li>
+        </ul>
+
+        <ul class="fuentes">
+          <li>Fuentes: Kohn R. et al., <em>Revista Panamericana de Salud Pública</em>, 2018.</li>
+          <li>Primera Encuesta Distrital de Salud Mental del DMQ, Municipio de Quito, 2024.</li>
+          <li>OMS, <em>Mental Health Atlas 2020</em> — Ecuador: 0,42 psiquiatras por 100.000 habitantes.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ================================ EMPRESAS =============================== -->
+    <section class="seccion" aria-labelledby="t-empresas">
+      <div class="contenedor dos-columnas">
+        <div>
+          <p class="kicker">Empresas, escuelas y municipios</p>
+          <h2 id="t-empresas">La misma clínica, fuera del consultorio</h2>
+          <p>Las charlas y talleres los dicta el mismo cuerpo clínico que atiende en el centro y que sostiene un programa de formación permanente interno. No contratamos expositores externos: habla quien escucha pacientes todas las semanas.</p>
+          <p>Acompañamos también la obligación legal: en Ecuador, toda empresa con más de 10 trabajadores debe implementar un Programa de Prevención de Riesgos Psicosociales y aplicar anualmente el cuestionario del Ministerio del Trabajo.</p>
+          <p><a class="enlace-flecha" href="empresas.html">Ver formatos y solicitar una propuesta <span aria-hidden="true">&rarr;</span></a></p>
+        </div>
+
+        <div class="tarjeta">
+          <p class="kicker">Contexto laboral en Ecuador</p>
+          <p><strong>75%</strong> de los trabajadores declara experimentar síndrome de burnout.</p>
+          <p><strong>56%</strong> considera que su empresa no ofrece un entorno que apoye la salud mental.</p>
+          <ul class="fuentes">
+            <li>Fuente: Estudio Burnout 2025, Multitrabajos.</li>
+            <li>Marco legal: Acuerdo Ministerial MDT-2017-0082, Ministerio del Trabajo del Ecuador.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================ CTA FINAL ============================== -->
+    <section class="seccion seccion--alt" aria-labelledby="t-cta">
+      <div class="contenedor">
+        <div class="cta-final">
+          <div>
+            <h2 id="t-cta">El caso no es del terapeuta. Es del equipo.</h2>
+            <p>Sesión de 50 minutos, $30. Presencial en Pérez Guerrero y Versalles, o virtual.</p>
+          </div>
+          <a class="btn btn--primario" href="contacto.html">Pedir una cita</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ================================== PIE ================================== -->
+  <footer class="pie">
+    <div class="contenedor">
+      <div class="pie__rejilla">
+        <div>
+          <a class="marca" href="index.html">
+            <svg class="marca__logo" viewBox="0 0 100 100" role="img" aria-label="Logotipo de Centro Velasteguí: la letra griega psi trazada dentro de un círculo" focusable="false">
+              <circle cx="50" cy="50" r="50" fill="var(--azul-profundo)"></circle>
+              <g transform="translate(50 50) scale(0.66) translate(-50 -50)">
+                <path d="M20 26 L20 52 A30 30 0 0 0 80 52 L80 26 M50 8 L50 94"
+                      fill="none" stroke="var(--hueso)" stroke-width="7" stroke-linecap="round"></path>
+              </g>
+            </svg>
+            <span>
+              <span class="marca__nombre">Centro Velasteguí</span>
+              <span class="marca__bajada">Psicología y salud mental</span>
+            </span>
+          </a>
+          <p class="pie__claim">Entrás a un equipo, no a un consultorio.</p>
+        </div>
+
+        <nav aria-label="Navegación del pie de página">
+          <h2>Secciones</h2>
+          <ul>
+            <li><a href="modelo.html">Cómo trabajamos</a></li>
+            <li><a href="areas.html">Áreas de atención</a></li>
+            <li><a href="empresas.html">Empresas y escuelas</a></li>
+            <li><a href="equipo.html">Equipo</a></li>
+            <li><a href="contacto.html">Contacto y cita</a></li>
+          </ul>
+        </nav>
+
+        <div>
+          <h2>Dónde estamos</h2>
+          <ul>
+            <li>Pérez Guerrero y Versalles, Quito</li>
+            <li>Planta baja, junto al parqueadero</li>
+            <!-- PLACEHOLDER: teléfono / WhatsApp definitivo -->
+            <li>Teléfono / WhatsApp: por confirmar</li>
+            <li><a href="mailto:contacto@centrovelastegui.ec">contacto@centrovelastegui.ec</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="pie__legal">
+        <p>&copy; 2026 Centro Velasteguí. Quito, Ecuador.</p>
+        <!-- PLACEHOLDER: RUC, horarios de atención y registro sanitario -->
+        <p>RUC y horarios de atención: por confirmar.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Único JS del sitio: abrir y cerrar el menú en móvil. -->
+  <script>
+    (function () {
+      var btn = document.getElementById('btn-menu');
+      var nav = document.getElementById('nav-principal');
+      if (!btn || !nav) return;
+      btn.addEventListener('click', function () {
+        var abierto = btn.getAttribute('aria-expanded') === 'true';
+        btn.setAttribute('aria-expanded', String(!abierto));
+        btn.setAttribute('aria-label', abierto ? 'Abrir el menú de navegación' : 'Cerrar el menú de navegación');
+        nav.hidden = abierto;
+      });
+    })();
+  </script>
+</body>
+</html>
